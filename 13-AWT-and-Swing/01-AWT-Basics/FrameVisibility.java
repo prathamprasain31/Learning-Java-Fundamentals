@@ -6,7 +6,7 @@ public class FrameVisibility {
     myFrame.setSize(50,50);
     myFrame.setLocation(200, 300);
     myFrame.setVisible(true);
-    myFrame.setBackground(Color.BLUE);
+   
  
   }
 }
