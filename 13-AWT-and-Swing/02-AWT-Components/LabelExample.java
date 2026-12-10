@@ -14,7 +14,7 @@ public class LabelExample{
     f.add(l2);
     f.add(l3);
 
-    //To arrange it vertically we use FlowLayout()
+    //To arrange it horizontally we use FlowLayout()
     f.setLayout(new FlowLayout());
 
     //making an Frame size to 300*200
