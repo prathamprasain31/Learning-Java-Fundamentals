@@ -1,4 +1,5 @@
-//Create a form that accepts a username and password
+//create a form that accepts users feedback
+
 import java.awt.*;
 
 public class TextAreaExample {
