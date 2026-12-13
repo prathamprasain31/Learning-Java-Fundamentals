@@ -19,6 +19,8 @@ AWT is platform-dependent in appearance because it uses native operating system 
 
 ## 3. AWT Class Hierarchy
 
+  ![AWT-Hierarchy](images/image.png)
+
 - Component: Base class for most visual AWT components.
 - Container: A component that can contain other components.
 - Window: A top-level window without a title bar or border by default.
