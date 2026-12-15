@@ -30,4 +30,3 @@ public class ItemListenerExample extends Frame implements ItemListener{
     new ItemListenerExample();
   }
 }
-//git commit -m "Add ItemListener demonstration"
