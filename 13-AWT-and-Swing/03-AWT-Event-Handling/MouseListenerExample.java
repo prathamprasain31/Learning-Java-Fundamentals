@@ -32,4 +32,3 @@ public static void main(String[] args) {
   new MouseListenerExample();
 }
 }
-//git commit -m "Add MouseListener demonstration"
