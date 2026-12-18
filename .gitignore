@@ -1,2 +1,13 @@
+# Compiled Java files
 *.class
+
+# Maven build directory
 target/
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
