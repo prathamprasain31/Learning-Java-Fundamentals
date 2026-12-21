@@ -28,4 +28,3 @@ public class ActionListenerExample extends Frame implements ActionListener{
     new ActionListenerExample();
   }
 }
-//git commit -m "Add ActionListener demonstration"
