@@ -1,3 +1,4 @@
+//Creating a password input fields
 import javax.swing.*;
 import java.awt.*;
 
