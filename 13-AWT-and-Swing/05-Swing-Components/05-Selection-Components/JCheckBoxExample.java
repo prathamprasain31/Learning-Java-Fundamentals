@@ -1,3 +1,4 @@
+//creating a form for selecting multiple subjects
 import javax.swing.*;
 import java.awt.*;
 
