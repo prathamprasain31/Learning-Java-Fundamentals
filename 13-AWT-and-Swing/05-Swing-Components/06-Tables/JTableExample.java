@@ -1,3 +1,4 @@
+//Display student Records in tabular formats
 import javax.swing.*;
 import java.awt.*;
 
