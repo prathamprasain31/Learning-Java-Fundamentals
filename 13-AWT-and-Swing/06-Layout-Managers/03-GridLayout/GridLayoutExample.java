@@ -37,13 +37,3 @@ public class GridLayoutExample {
 //Important experiment: Resize the JFrame and observe that all 16 buttons maintain equal dimensions.
 
 
-/*
-# Additional information about GridLayout:
-
-1. GridLayout gives all components equal dimensions.
-2. Components cannot independently control their cell sizes.
-3. The number of components determines how many cells are occupied.
-4. If there are more components than the specified grid capacity, GridLayout can adjust the effective number of rows or columns according to its constructor settings.
-5. GridLayout is suitable for calculators, keypads and Tic-Tac-Toe games.
- */
-
